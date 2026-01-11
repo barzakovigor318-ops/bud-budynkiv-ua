@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>bud_budynkiv_ua - Будівництво будинків під ключ</title>
+<style>
+body { font-family:'Arial',sans-serif;margin:0;padding:0;line-height:1.6;color:#333;background:#f8f8f8;scroll-behavior:smooth;}
+a{text-decoration:none;color:inherit;}
+header {background:#1e3a5f url('images/header.jpg') no-repeat center/cover;color:#fff;text-align:center;padding:120px 20px;overflow:hidden;}
+header h1{font-size:2.5rem;margin-bottom:10px;opacity:0;transform:translateY(-20px);animation:fadeInUp 1s forwards 0.3s;}
+header p{font-size:1.2rem;margin-bottom:20px;opacity:0;transform:translateY(-20px);animation:fadeInUp 1s forwards 0.6s;}
+header a.button{background:#f0a500;color:#fff;padding:15px 30px;border-radius:5px;font-weight:bold;transition:0.3s;display:inline-block;opacity:0;transform:translateY(-20px);animation:fadeInUp 1s forwards 0.9s;}
+header a.button:hover{background:#d18e00;}
+@keyframes fadeInUp{to{opacity:1;transform:translateY(0);}}
+section{padding:60px 20px;max-width:1200px;margin:auto;}
+h2{text-align:center;margin-bottom:40px;font-size:2rem;color:#1e3a5f;}
+.services,.why-us,.work-process,.contacts{display:flex;flex-wrap:wrap;gap:20px;justify-content:center;}
+.card{background:#fff;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.1);padding:20px;flex:1 1 250px;max-width:300px;text-align:center;opacity:0;transform:translateY(20px);transition:0.6s;}
+.card.show{opacity:1;transform:translateY(0);}
+.card h3{margin-bottom:10px;color:#1e3a5f;}
+.card p{color:#555;}
+.gallery{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;}
+.gallery img{width:300px;border-radius:5px;opacity:0;transform:scale(0.9);transition:0.6s;}
+.gallery img.show{opacity:1;transform:scale(1);}
+footer{background:#1e3a5f;color:#fff;text-align:center;padding:40px 20px;position:relative;}
+footer a.button{background:#f0a500;color:#fff;padding:10px 20px;border-radius:5px;font-weight:bold;display:inline-block;margin-top:15px;}
+.call-button{position:fixed;bottom:30px;right:30px;background:#f0a500;color:#fff;padding:15px 20px;border-radius:50px;font-weight:bold;text-align:center;box-shadow:0 4px 10px rgba(0,0,0,0.3);z-index:999;transition:0.3s;}
+.call-button:hover{background:#d18e00;}
+input,textarea{width:100%;padding:10px;margin-bottom:10px;border-radius:5px;border:1px solid #ccc;}
+button.submit-btn{background:#f0a500;color:#fff;padding:10px 20px;border:none;border-radius:5px;font-weight:bold;cursor:pointer;}
+button.submit-btn:hover{background:#d18e00;}
+@media(max-width:768px){header h1{font-size:2rem;}header p{font-size:1rem;}.gallery img{width:100%;max-width:300px;}.call-button{padding:12px 16px;font-size:0.9rem;}}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Будівництво будинків під ключ – bud_budynkiv_ua</h1>
+<p>Міцно. Чесно. Надовго.</p>
+<a href="#contacts" class="button">Зателефонувати зараз</a>
+</header>
+
+<section id="services">
+<h2>Наші послуги</h2>
+<div class="services">
+<div class="card"><h3>Будівництво будинків</h3><p>Будинки під ключ будь-якої складності.</p></div>
+<div class="card"><h3>Фундаменти та підвали</h3><p>Надійна основа для вашого будинку.</p></div>
+<div class="card"><h3>Криші</h3><p>Будівництво дахів різного типу та матеріалу.</p></div>
+<div class="card"><h3>Паркан</h3><p>Бетон, метал, профнастил – швидко та надійно.</p></div>
+<div class="card"><h3>Укриття та навіси</h3><p>Гаражі, сховища, додаткові споруди.</p></div>
+</div>
+</section>
+
+<section id="why-us">
+<h2>Чому обирають нас</h2>
+<div class="why-us">
+<div class="card"><h3>Досвід та професіоналізм</h3><p>Реальні проекти, гарантія якості.</p></div>
+<div class="card"><h3>Реальні об’єкти</h3><p>Фото та відгуки задоволених клієнтів.</p></div>
+<div class="card"><h3>Чіткі строки</h3><p>Робота без затримок та неприємних сюрпризів.</p></div>
+<div class="card"><h3>Без посередників</h3><p>Прямий контакт з майстрами та керівництвом.</p></div>
+</div>
+</section>
+
+<section id="gallery">
+<h2>Наші роботи</h2>
+<div class="gallery">
+<img src="images/gallery1.jpg" alt="Фундамент">
+<img src="images/gallery2.jpg" alt="Дах">
+<img src="images/gallery3.jpg" alt="Паркан">
+</div>
+</section>
+
+<section id="work-process">
+<h2>Як ми працюємо</h2>
+<div class="work-process">
+<div class="card"><h3>Консультація</h3><p>Виїзд на об’єкт та оцінка робіт.</p></div>
+<div class="card"><h3>Кошторис</h3><p>Безкоштовний та прозорий розрахунок.</p></div>
+<div class="card"><h3>Виконання</h3><p>Якісне будівництво згідно з планом.</p></div>
+<div class="card"><h3>Передача об’єкта</h3><p>Клієнт отримує готовий проект.</p></div>
+</div>
+</section>
+
+<section id="contacts">
+<h2>Контакти</h2>
+<div class="contacts">
+<div class="card">
+<p>📍 Київ та Київська область</p>
+<p>📞 Телефон: <a href="tel:+380XXXXXXXXX">+380 XX XXX XX XX</a></p>
+<p>✉ Email: info@bud_budynkiv.ua</p>
+</div>
+<div class="card">
+<h3>Залиште заявку</h3>
+<form id="contactForm">
+<input type="text" name="name" placeholder="Ваше ім'я" required>
+<input type="tel" name="phone" placeholder="Телефон" required>
+<textarea name="message" placeholder="Коментар" rows="3"></textarea>
+<button type="submit" class="submit-btn">Відправити заявку</button>
+</form>
+<p id="formMessage" style="margin-top:10px;color:green;"></p>
+</div>
+</div>
+</section>
+
+<footer>
+<p>bud_budynkiv_ua – Міцно. Чесно. Надовго.</p>
+<a href="#contacts" class="button">Зв'язатися зараз</a>
+</footer>
+
+<a href="tel:+380XXXXXXXXX" class="call-button">📞 Замовити дзвінок</a>
+
+<script>
+function showOnScroll(){
+const cards=document.querySelectorAll('.card');
+const images=document.querySelectorAll('.gallery img');
+const triggerBottom=window.innerHeight*0.85;
+cards.forEach(card=>{if(card.getBoundingClientRect().top<triggerBottom){card.classList.add('show');}});
+images.forEach(img=>{if(img.getBoundingClientRect().top<triggerBottom){img.classList.add('show');}});
+}
+window.addEventListener('scroll',showOnScroll);
+window.addEventListener('load',showOnScroll);
+
+// Telegram форма
+const form=document.getElementById('contactForm');
+const formMessage=document.getElementById('formMessage');
+const TELEGRAM_BOT_TOKEN='ВАШ_ТОКЕН_БОТА';
+const TELEGRAM_CHAT_ID='ВАШ_CHAT_ID';
+
+form.addEventListener('submit',function(e){
+e.preventDefault();
+const name=form.name.value;
+const phone=form.phone.value;
+const message=form.message.value;
+const text=`Нова заявка з сайту bud_budynkiv_ua:\n\nІм'я: ${name}\nТелефон: ${phone}\nКоментар: ${message}`;
+fetch(`https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage`,{
+method:'POST',
+headers:{'Content-Type':'application/json'},
+body:JSON.stringify({chat_id:TELEGRAM_CHAT_ID,text:text})
+})
+.then(response=>{
+if(response.ok){formMessage.textContent="Дякуємо, ми зв’яжемося з вами найближчим часом!";form.reset();}
+else{formMessage.textContent="Помилка! Спробуйте пізніше.";formMessage.style.color="red";}})
+.catch(error=>{console.error(error);formMessage.textContent="Помилка! Спробуйте пізніше.";formMessage.style.color="red";});
+});
+</script>
+
+</body>
+</html>
